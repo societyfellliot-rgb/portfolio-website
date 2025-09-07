@@ -1,0 +1,147 @@
+/* ESTILO GERAL */
+
+*{
+    margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+
+.poppins-light {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+
+
+}
+
+
+body{
+    background-color: #000000;
+    height: 100vh;
+}
+
+.interface{
+    max-width: 1280px;
+    margin:0 auto;
+    }
+
+    .flex{
+        display: flex;
+            }
+
+            .btn-contato button{
+                padding: 10px;
+                font-size: 18px;
+                font-weight: 600;
+                background-color: rgb(189, 79, 0);
+                border-radius: 30px;
+                cursor: pointer;
+                transition: .2s;
+            }
+            h2.titulo{
+                color: #ffffff;
+                font-size: 34px;
+                text-align: center;
+
+            }
+         
+   
+    /* ESTILO DO CABECALHO */
+    header{
+        padding: 40px 4%;
+
+    }
+
+    header > .interface{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    header a{
+        color: #524c4c;
+        text-decoration: none;
+        display: inline-block;
+        transition: .2s;
+    }
+
+
+    header a:hover{
+        color: #ffffff;
+        transform: scale(1.05);
+    }
+    header nav ul{
+        list-style: none;
+    }
+        
+     header nav ul li{
+        display: inline-block;
+        padding: 0 40px;
+        }
+           header .btn-contato button{
+        padding: 10px 40px;
+        font-size: 18px;
+        font-weight: 600;
+        background-color: chocolate;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    
+    }
+
+
+   
+         header .btn-contato button:hover{
+            box-shadow: 0px 0px 8px rgb(155, 87, 38);
+            transform: scale(1.05);
+
+         }
+
+         /* ESTILO DO TOPO DO SITE */
+         section.topo-do-site{
+            padding: 40px 4%;
+         }
+
+         section.topo-do-site .flex{
+            align-items: center;
+            justify-content:center;
+            gap: 90px;
+
+            
+         }
+        
+         .topo-do-site h1{
+            color: #ffffff;
+            font-size: 40px;
+            line-height: 40px;
+
+         }
+         .topo-do-site h1 span{
+            color: #ffffff;
+            
+         }
+            .topo-do-site.txt-topo-site p{
+                color: #7a0707;
+                margin: 40px 0;
+            }
+            .topo-do-site .img-topo-site img{
+                width: 400px;
+                position: relative;
+                animation: flutuar 2s ease-in-out infinite alternate;
+            }
+
+            @keyframes flutuar {
+                0%{
+                    top: 0;
+                }
+                    100%{
+                        top: 30px;
+                    }
+            }
+            /*ESTILO DAS ESPECIALIDADES*/
+    section.especialidades{
+        padding: 40px 4%;
+    }
+        
